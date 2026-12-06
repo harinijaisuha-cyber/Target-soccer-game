@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#102b27" />
+  <title>Target Soccer — Harini</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">SPORTS · G0725</p>
+        <h1>Target <span>Soccer</span></h1>
+      </div>
+      <button id="restartBtn" class="restart-btn" type="button">↻ Restart</button>
+    </header>
+
+    <section class="hud" aria-label="Game status">
+      <div class="hud-card"><span>LEVEL</span><strong id="levelValue">1 / 2</strong></div>
+      <div class="hud-card"><span>SCORE</span><strong id="scoreValue">0</strong></div>
+      <div class="hud-card"><span>TARGETS</span><strong id="targetValue">0 / 5</strong></div>
+      <div class="hud-card"><span>BALLS LEFT</span><strong id="ballsValue">5</strong></div>
+      <div class="hud-card"><span>TIME</span><strong id="timeValue">45</strong></div>
+    </section>
+
+    <section class="arena-wrap">
+      <canvas id="gameCanvas" width="900" height="520" aria-label="Target Soccer game arena"></canvas>
+      <div id="messagePanel" class="message-panel">
+        <p class="message-kicker">LEVEL 1 · TRAINING FIELD</p>
+        <h2>Take your best shot!</h2>
+        <p>Move your pointer to aim. Click the field or press <b>Space</b> to kick the ball at a moving target.</p>
+        <button id="startBtn" class="primary-btn" type="button">Start Game</button>
+      </div>
+    </section>
+
+    <footer class="bottom-row">
+      <p id="statusText">Hit 5 moving targets using your 5 balls to unlock Level 2.</p>
+      <p class="controls">AIM: MOVE POINTER <span>·</span> KICK: CLICK / SPACE</p>
+    </footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
